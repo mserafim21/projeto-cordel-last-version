@@ -1,0 +1,108 @@
+@charset "UTF-8";
+@font-face {
+    font-family: Sriracha;
+    src: url(fontes/Sriracha-Regular.ttf);
+}
+@font-face {
+    font-family: Passion-bold;
+    src: url(fontes/Passion_One/PassionOne-Bold.ttf);
+}
+* {
+    padding: 0px;
+    margin: 0px;
+    
+}
+
+header {
+    background-color: black;
+    color: white;
+}
+
+header > h1 {
+    padding-top: 50px;
+    font-size: 10vw;
+    font-family: Passion-bold, sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-variant: small-caps;
+    text-align: center;
+}
+
+header > p {
+    padding-bottom: 50px;
+    text-align: center;
+    color: white;
+    font-family: verdana;
+    font-size: 1em;
+}
+
+header > p > a {
+    color: white;
+    text-decoration: none;
+    font-family: verdana;
+    font-weight: 700;
+}
+
+header > p > a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-left: 30px;
+    font-family: Sriracha, sans-serif;
+    font-size: 3vw;
+    line-height: 2em;
+}
+
+section.normal {
+    padding-left: 40px;
+}
+
+section.imagem1 {
+    background-image: url(imagens/background001.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: right center;
+    background-color: black;
+    box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.459);
+}
+
+section.imagem1 > p {
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 50vw;
+    padding: 10px;
+    color: white;
+    text-shadow: 0px 0px 10px black;
+}
+
+section.imagem2 {
+    background-image: url(imagens/background002.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: right center;
+    background-color: black;
+    box-shadow: 5px 5px 15px 0px rgba(0, 0, 0, 0.459);
+}
+
+section.imagem2 > p {
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 50vw;
+    padding: 10px;
+    color: white;
+    text-shadow: 0px 0px 10px black;
+}
+
+footer {
+    padding: 10px;
+    background-color: black;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    font-size: 1em;
+}
+
+footer > span {
+    font-weight: 700;
+}
